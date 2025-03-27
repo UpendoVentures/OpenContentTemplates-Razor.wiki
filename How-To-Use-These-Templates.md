@@ -1,4 +1,4 @@
-## How To Use These Templates
+The following instructions will get you up and running to use these powerful content templates on your DNN-based website. 💪🏽  
 
 1. Be sure you have [DNN installed](https://dnncommunity.org/How-To/Download-and-Install) with [the latest version of OpenContent](https://opencontent.readme.io/) installed as well.
 2. Have an OpenContent module added to any page.
