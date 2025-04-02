@@ -1,5 +1,7 @@
 The following table is meant to make it easier to see and know what various templates exist and what they're to be used for.  
 
+- [Prerequisites](https://github.com/UpendoVentures/OpenContentTemplates-Razor/wiki#prerequisites)  
+
 **Please Note:** Some of these templates are not meant to be immediately fully functional.  For example, the ones which display a set of forms would need to be wired up to a backend web service or API call.  However, these are a great way to have your own **starting point** for your own forms (*as an example*).  
 
 > **IMPORTANT!** Links will open an HTML version of the documentation. Click the **BACK BUTTON** to **Return**.  
