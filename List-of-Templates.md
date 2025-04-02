@@ -1,5 +1,7 @@
 The following table is meant to make it easier to see and know what various templates exist and what they're to be used for.  
 
+**Please Note:** Some of these templates are not meant to be immediately fully functional.  For example, the ones which display a set of forms would need to be wired up to a backend web service or API call.  However, these are a great way to have your own **starting point** for your own forms (*as an example*).  
+
 | Template Name | Description |
 |---------------|-------------|
 | [DNN-Messages](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/DNN-Messages/DNN-Messages.html) | ... |
@@ -33,9 +35,9 @@ The following table is meant to make it easier to see and know what various temp
 | [Porto-Maps-Template](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Maps-Template/Porto-Maps-Template.html) | The Porto-Maps-Template component allows you to create interactive maps with customizable markers, icons, and HTML content. It supports various configurations to match your design needs. |
 | [Porto-Medias](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Medias/Porto-Medias.html) | The Porto-Medias component allows you to embed media content such as YouTube videos, Vimeo videos, SoundCloud tracks, and more. This component is highly flexible and integrates seamlessly with OpenContent. |
 | [Porto-Modals-Forms](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Modals-Forms/Porto-Modals-Forms.html) | The Porto-Modals-Forms component allows you to create customizable modal dialogs with embedded forms. This component supports various input types, including text, email, URL, and textarea. It integrates seamlessly with OpenContent. |
-| [Porto-Modals](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Modals/Porto-Modals.html) |  |
-| [Porto-Ordered-List](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Ordered-List/Porto-Ordered-List.html) |  |
-| [Porto-Pagination](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Pagination/Porto-Pagination.html) |  |
+| [Porto-Modals](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Modals/Porto-Modals.html) | The Porto-Modals component allows you to create customizable modal dialogs with various styles, sizes, and button configurations. This component is highly flexible and integrates seamlessly with OpenContent. |
+| [Porto-Ordered-List](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Ordered-List/Porto-Ordered-List.html) | The Porto-Ordered-List component allows you to create ordered lists with customizable styles and content. This component is highly flexible and integrates seamlessly with OpenContent. |
+| [Porto-Pagination](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Pagination/Porto-Pagination.html) | The Porto-Pagination component allows you to create pagination controls with customizable button sizes and active states. This component is highly flexible and integrates seamlessly with OpenContent. |
 | [Porto-Paragraphs-Side-Image](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Paragraphs-Side-Image/Porto-Paragraphs-Side-Image.html) |  |
 | [Porto-Paragraphs](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Paragraphs/Porto-Paragraphs.html) |  |
 | [Porto-Popover](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/Porto-Popover/Porto-Popover.html) |  |
