@@ -1,5 +1,3 @@
-Welcome to the OpenContentTemplates-Razor wiki!
-
 These [OpenContent](https://opencontent.readme.io/) content templates were built for the entire DNN community to use and enjoy.  They help website owners build and deploy content more quickly, while using a structured content approach.  
 
 With these templates being built using Razor, it allows easier integration with server-side logic and APIs, as well as a stronger SEO implementation.  
@@ -7,6 +5,19 @@ With these templates being built using Razor, it allows easier integration with 
 We also have some very useful nuggets in here for you to use to help manage your DNN website.  💪🏽😎 
 
 - [How to Use these Templates](how-to-use-these-templates)  
+
+## Prerequisites  
+
+Please be sure your environment is at least using:  
+
+- [DNN Platform](https://github.com/dnnsoftware/Dnn.Platform/releases/latest) 9.11+  
+- [OpenContent](https://github.com/sachatrauwaen/OpenContent/releases/latest) 5.1+  
+
+### Optional Dependencies    
+- Bootstrap 5 & FontAwesome 5  
+
+### NOT a Dependency  
+- Mandeeps Porto theme
 
 <hr />
 
