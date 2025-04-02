@@ -2,6 +2,8 @@ The following table is meant to make it easier to see and know what various temp
 
 **Please Note:** Some of these templates are not meant to be immediately fully functional.  For example, the ones which display a set of forms would need to be wired up to a backend web service or API call.  However, these are a great way to have your own **starting point** for your own forms (*as an example*).  
 
+> **IMPORTANT!** Links will open an HTML version of the documentation. Click the **BACK BUTTON** to **Return**.  
+
 | Template Name | Description |
 |---------------|-------------|
 | [DNN-Messages](https://htmlpreview.github.io/?https://github.com/UpendoVentures/OpenContentTemplates-Razor/blob/main/DNN-Messages/DNN-Messages.html) | ... |
