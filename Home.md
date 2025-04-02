@@ -17,7 +17,7 @@ Please be sure your environment is at least using:
 - Any template NOT marked with a trailing `-NoBS` in the name is likely relying on [Bootstrap 5](https://getbootstrap.com/docs/5.0/getting-started/introduction/) & [FontAwesome 5](https://fontawesome.com/v5/search)  
 
 ### Porto is NOT a Dependency  
-While these templates were originally built with and using the popular [Mandeeps Porto theme](https://porto.mandeeps.com], you DON'T need to be using it for these templates to be useful to you.  They will be equally useful as long as you're 
+While these templates were originally built with and using the popular [Mandeeps Porto theme](https://porto.mandeeps.com], you DON'T need to be using it for these templates to be useful to you.  They will be equally useful as long as you're using [Bootstrap 5](https://getbootstrap.com/docs/5.0/getting-started/introduction/) & [FontAwesome 5](https://fontawesome.com/v5/search) in your theme.  
 
 <hr />
 
