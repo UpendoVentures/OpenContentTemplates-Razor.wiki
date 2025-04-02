@@ -16,8 +16,8 @@ Please be sure your environment is at least using:
 ### Optional Dependencies    
 - Bootstrap 5 & FontAwesome 5  
 
-### NOT a Dependency  
-- Mandeeps Porto theme
+### Porto is NOT a Dependency  
+While these templates were originally built with and using the popular [Mandeeps Porto theme](https://porto.mandeeps.com], you DON'T need to be using it for these templates to be useful to you.  They will be equally useful as long as you're 
 
 <hr />
 
