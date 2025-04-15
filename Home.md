@@ -6,8 +6,11 @@ We also have some very useful nuggets in here for you to use to help manage your
 
 - [How to Use these Templates](how-to-use-these-templates)  
 
-##  Benefits  
+##  Key Benefits  
 
+- Based on Bootstrap 5 & MVC Razor.  
+- Literally saves hours of web development time per page.  
+- Excellent starting points for nearly all kinds of websites and content types.  
 - Automatically removes the `Admin Border Message` on page load.  
 - Exposes the module title to content editors for better naming conventions.  
 - Implmenents link anchors in a content-friendly way.  
