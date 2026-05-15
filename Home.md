@@ -1,4 +1,4 @@
-<img width="1200" height="628" alt="Upendo DNN - OpenContent Templates Razor GitHub Banner-1200x628" src="https://github.com/user-attachments/assets/c496c43f-3edf-4bc2-b5ca-4bade23a496d" />
+<img alt="Upendo DNN - OpenContent Templates Razor GitHub Banner-1200x628" src="https://github.com/user-attachments/assets/c496c43f-3edf-4bc2-b5ca-4bade23a496d" />
 
 These [OpenContent](https://opencontent.readme.io/) content templates were built for the entire DNN community to use and enjoy.  They help website owners build and deploy content more quickly, while using a structured content approach.  
 
